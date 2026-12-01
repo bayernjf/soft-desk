@@ -1,16 +1,16 @@
 # Handoff — soft-desk
 
-更新时间：2026-09-10
+更新时间：2026-12-01
 
 ## 待办登记（标准）
 
 > 本段是本产品唯一活跃待办入口；详细背景见下方原有章节。
-> 最近同步：2026-09-10
+> 最近同步：2026-12-01
 
 <!-- tier:todos v1 -->
 | id | title | status | priority | owner | next | evidence | updated |
 |---|---|---|---|---|---|---|---|
-| SD-01 | push `feature/20260622` 并合入主干 | open | p1 | owner | `git push` 后合并 | `handoff.md` 下一步 #4 | 2026-09-10 |
+| SD-01 | push `feature/20260622` 并合入主干 | done | p1 | owner | 已闭环（2026-12-01 复核）：本地与远端均无 `feature/20260622` 分支，当前分支 `dev`，`origin/dev..HEAD` = 0、`origin/main..HEAD` = 0 | `git branch -a`、`git rev-list --count` 实测 | 2026-12-01 |
 | SD-02 | electron-builder v27 稳定后评估 | planned | p3 | self | v27 稳定后评估 native ESM / Node≥22.12 / `migrate-schema` | `handoff.md` 下一步 #3 | 2026-09-10 |
 <!-- /tier:todos -->
 
@@ -23,7 +23,16 @@ SoftDesk 桌面应用版：本地软件管理与智能启动工具，基于 Elec
 
 常用命令：`npm run dev`（热重载 + DevTools）、`npm run build`、`npm test`（vitest）、`npm run lint`。
 
-## 当前状态（分支 feature/20260622）
+## 当前状态（2026-12-01 复核：分支 `dev`）
+- **分支与远端**：当前分支 `dev`；`git rev-list --count origin/dev..HEAD` = **0**、
+  `origin/main..HEAD` = **0**，工作区干净。`feature/20260622` 在本地与远端均已不存在，
+  SD-01（push 并合入主干）已闭环。
+- **最近提交**：`cec22cf feat(security): add Content-Security-Policy to all three html entries`、
+  `56e75cb fix(ai): restrict ai:test endpoints and stop echoing upstream bodies`（2026-11-03）、
+  `a57d7d3 docs(handoff): add machine-readable todo register`（2026-11-26）。
+- **待办**：只剩 SD-02（electron-builder v27 稳定后评估），SD-01 已划 done。
+
+### 历史（2026-09，分支 feature/20260622）
 - **本地领先 origin/feature/20260622 20 余个提交，尚未推送**（准确数量以
   `git rev-list --count origin/feature/20260622..HEAD` 为准），主题集中在一批质量与构建修复：
   错误边界（`84f6708`，后续 `22709e2` 修掉 file:// 下整页 reload 白屏的次生 bug）、
