@@ -14,6 +14,16 @@
 | SD-02 | electron-builder v27 稳定后评估 | planned | p3 | self | v27 稳定后评估 native ESM / Node≥22.12 / `migrate-schema` | `handoff.md` 下一步 #3 | 2026-09-10 |
 <!-- /tier:todos -->
 
+## 文档地图
+
+- 文档入口：`docs/README.md`。
+- 待办入口：本文件 `## 待办登记（标准）`。
+
+## 归档惯例
+
+- 最近 5 条变更保留在本文件；更早记录滚入 `docs/handoff-archive-YYYY-MM-DD.md`。
+- 归档文件冻结只读，不再追加新决策。
+
 ## 项目概况
 SoftDesk 桌面应用版：本地软件管理与智能启动工具，基于 Electron + electron-builder 打包
 （`electron/` + `electron-builder`），与纯网页版共享同一套 React 源码。
