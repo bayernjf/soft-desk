@@ -282,3 +282,9 @@ Closes #<issue号>
 - 不要往 IPC 通道里传敏感数据（密码、token 等），优先用主进程本地存储
 - 不要在渲染进程直接访问 Node.js API，必须通过 preload 白名单桥接
 - 不要在用户未同意的情况下收集任何使用数据（analytics 默认关闭）
+
+## 全局文档与 Git 规范
+
+- Git 分支、提交、PR：遵循 [`bayjf/docs/GIT-CONVENTION.md`](../bayjf/docs/GIT-CONVENTION.md)。
+- 文档目录、命名、handoff 与归档：遵循 [`bayjf/docs/DOC-CONVENTION.md`](../bayjf/docs/DOC-CONVENTION.md)。
+- 本仓文档入口：[`docs/README.md`](docs/README.md)。
