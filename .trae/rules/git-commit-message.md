@@ -3,6 +3,8 @@ alwaysApply: true
 scene: git_message
 ---
 
+> Canonical Git rules: `../bayjf/docs/GIT-CONVENTION.md` (fallback https://github.com/bayernjf/bayjf/blob/dev/docs/GIT-CONVENTION.md). If this prompt conflicts with GIT-CONVENTION, GIT-CONVENTION wins.
+
 You are a Git history architect expert.
 Input: Full git diff of all staged files / selected existing commits.
 TASK RULES (MANDATORY, DO NOT IGNORE):
@@ -33,4 +35,3 @@ Commit messages must be in English.
 
 Additional Rules:
 - Keep the commit author as the user; do NOT add an AI co-author.
-- Do NOT push commits unless the user explicitly requests it.
